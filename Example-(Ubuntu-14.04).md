@@ -1,5 +1,3 @@
-# Example (Ubuntu 14.04)
-
 ### installation
 
 preparations for git clone
