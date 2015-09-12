@@ -52,13 +52,13 @@ sudo ./peinjector-interceptor_install.sh
 ```
 
 ### usage
- - go to https://{your_ip}:3333
- - navigate to "shellcode"
- - scroll to "demo (calc)"
- - klick on "create and send shellcode"
- - set your firefox proxy setting to {your_ip}:8080
- - download any PE-File (example: putty.exe)
- - you will see, the program is infected
+1. go to _https://{your_ip}:3333_
+1. navigate to "_shellcode_"
+1. scroll to "_demo (calc)_"
+1. klick on "_create and send shellcode_"
+1. set your firefox proxy setting to _{your_ip}:8080_
+1. download any PE-File (example: putty.exe)
+1. you will see, the program is infected!
 
 ### peinjector feature
  - Remove integrated integrity checks, such as PE header checksums, certificates, force-check-checksum-flag, ...
