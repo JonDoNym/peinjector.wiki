@@ -29,4 +29,4 @@ eu.peinjector
 ```
 
 ## preparations
-First of all you need a peinjector-server. pe-injector-interceptor and pe-injector-control are not needed. (Use the [[Guide:-full-installation]] or [[Guide:-Raspberry-Pi-image]])
+First of all you need a peinjector-server. interceptor and control are not needed. (Use the [[Guide:-full-installation]] or [[Guide:-Raspberry-Pi-image]])
