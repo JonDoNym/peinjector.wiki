@@ -69,20 +69,25 @@ sudo service peinjector-control start
 ```
 
 set a password for the gui
-1. Go _to https://{your_ip}:3333/settings.htm_
-1. set a password (_set password for user 'admin'_)
-1. activate the authentication (_enable authentication_)
-1. USER: admin; PASS: {your_pass}
+ 1. Go _to https://{your_ip}:3333/settings.htm_
+ 1. set a password (_set password for user 'admin'_)
+ 1. activate the authentication (_enable authentication_)
+ 1. USER: admin; PASS: {your_pass}
 
+binding the peinjector ports on localhost   
+if you do that, only the webgui and the proxy can connect to the injector server (recommend)
+ 1. Go to _https://{your_ip}:3333/injector.htm_
+ 1. click on the button local (control interface)
+ 1. click on the button local (data interface)
 
 ## Usage
-1. Go to _https://{your_ip}:3333_
-1. Navigate to "_shellcode_"
-1. Scroll to "_demo (calc)_"
-1. Click on "_create and send shellcode_"
-1. Set your firefox proxy setting to _{your_ip}:8080_
-1. Download any PE-File (Example: putty.exe or a hundreds of megabytes big AV setup to see the seamless infection in action)
-1. You will see, the program is infected!
+ 1. Go to _https://{your_ip}:3333_
+ 1. Navigate to "_shellcode_"
+ 1. Scroll to "_demo (calc)_"
+ 1. Click on "_create and send shellcode_"
+ 1. Set your firefox proxy setting to _{your_ip}:8080_
+ 1. Download any PE-File (Example: putty.exe or a hundreds of megabytes big AV setup to see the seamless infection in action)
+ 1. You will see, the program is infected!
 
 ## Peinjector features
  - Remove integrated integrity checks, such as PE header checksums, certificates, force-check-checksum-flag, ...
