@@ -19,6 +19,7 @@ SHA-256: B73B2335B20BC61FEB1C9DDD20663D5F92B6ACEC6B3912E2DD63A148955EC031
 ```
  - [Download from Google Drive](https://drive.google.com/file/d/0B6Ky4EnlmZeMRUNNV1drbHYtQzQ/view?usp=sharing)
  - [Download from Dropbox](https://www.dropbox.com/s/hv3il65ybjksyrd/raspi2_peinjector_image.xz?dl=0)
+ - [Download from 0x1337.eu](https://0x1337.eu/downloads/raspi2_peinjector_image.xz)
 
 ## Unpack
 xz is a lossless data file format: [[https://en.wikipedia.org/wiki/Xz]]
