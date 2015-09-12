@@ -31,7 +31,8 @@ eu.peinjector
 ## preparations
 First of all you need a peinjector-server. interceptor and control are not needed. (Use the [[Guide:-full-installation]] or [[Guide:-Raspberry-Pi-image]])
 
-Make sure, that the control port and data port are reachable: **/etc/peinjector/config.ini**
+Make sure, that the control port and data port are reachable:      
+**/etc/peinjector/config.ini**
 ```
 ; 1 ... local only
 ; 0 ... global
