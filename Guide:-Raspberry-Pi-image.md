@@ -26,7 +26,7 @@ SHA-256: 03E8BEF53FCA2E80B1CB0A242B3B48DA25B11CC46F8AE05B47B3E3B5A3BF8403
 xz is a lossless data file format: [[https://en.wikipedia.org/wiki/Xz]]
 * Linux:
 ```
-xz -d raspi2_peinjector_image.xz
+xz -d rpi2_peinjector.img.xz
 ```
 
 * Windows:
