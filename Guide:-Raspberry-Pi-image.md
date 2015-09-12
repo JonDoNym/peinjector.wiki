@@ -32,7 +32,7 @@ xz -d raspi2_peinjector_image.xz
 * Windows:
 Use [7-Zip](http://www.7-zip.org/)
 
-## Installation                                  
+## write the image to the sdcard                                  
 * [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 * [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 * [Mac Os](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
