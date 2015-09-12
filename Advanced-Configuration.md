@@ -13,3 +13,6 @@ You need to restart the server with _sudo service peinjector restart_ to take ef
  - default configuration with description: **/etc/peinjector-control/config_default.ini**
  - active configuration: **/etc/peinjector-control/config.ini**
  - webserver certificat (pub+priv): **/etc/peinjector-control/cert_example_do_not_use_this.pem** (replace it with your own!)
+
+
+yala yala yala
