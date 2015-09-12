@@ -18,9 +18,9 @@ raspi2_peinjector_image.xz
 SHA-256: -
 ```
  - [Download from Google Drive](https://drive.google.com/file/d/00000000000000/view?usp=sharing)
- - [Download from Dropbox](https://www.dropbox.com/s/00000000000/raspi2_peinjector_image.xz?dl=0)
- - [Download from OneDrive](https://www.ooneedriiveeeeeeeeee0.com/file)
- - [Download from 0x1337.eu](https://0x1337.eu/downloads/000000000000.xz)
+ - [Download from Dropbox](https://www.dropbox.com/s/hv3il65ybjksyrd/raspi2_peinjector_image.xz?dl=0)
+ - [Download from OneDrive](https://onedrive.live.com/redir?resid=3E94FB3118F4BB70!174&authkey=!AIFO1k4VmVwIwoY&ithint=file%2cxz)
+ - [Download from 0x1337.eu](https://0x1337.eu/downloads/raspi2_peinjector_image.xz)
 
 ## Unpack
 xz is a lossless data file format: [[https://en.wikipedia.org/wiki/Xz]]
