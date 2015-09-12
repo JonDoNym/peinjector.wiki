@@ -77,8 +77,9 @@ set a password for the gui
 binding the peinjector ports on localhost   
 if you do that, only the webgui and the proxy can connect to the injector server (recommend)
  1. Go to _https://{your_ip}:3333/injector.htm_
- 1. click on the button local (control interface)
- 1. click on the button local (data interface)
+ 1. click on the _local_ button (control interface)
+ 1. click on the _local_ button (data interface)
+ 1. click on the _restart_ button to restart the peinjector
 
 ## Usage
  1. Go to _https://{your_ip}:3333_
