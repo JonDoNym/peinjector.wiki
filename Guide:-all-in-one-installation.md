@@ -1,6 +1,6 @@
 ## Overview
 Install all components (server, webgui, proxy) at one system and use it for a small example.
-This tutorial also works with debian.
+This tutorial also works with ubuntu and debian.
 
 **Ports**
  - **3333:**    python webserver (GUI)
