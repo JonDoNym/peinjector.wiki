@@ -36,12 +36,10 @@ Use [7-Zip](http://www.7-zip.org/)
 * [Mac Os](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 
 ## Usage
- - The system needs a IP via DHCP
- - peinjector, peinjector-control und peinjector-interceptor laufen als Service.
-
-SSH Zugang: root
-Passwort: raspberry
-
-Der Interceptor-Proxy hört auf Port 8080 und das Config-Interface ist via https auf Port 3333 zu erreichen.
-
-Viel Spaß damit ;)
+1. Go to _https://{your_rasp_ip}:3333_
+1. Navigate to "_shellcode_"
+1. Scroll to "_demo (calc)_"
+1. Click on "_create and send shellcode_"
+1. Set your firefox proxy setting to _{your_rasp_ip}:8080_
+1. Download any PE-File (Example: putty.exe or a hundreds of megabytes big AV setup to see the seamless infection in action)
+1. You will see, the program is infected!
