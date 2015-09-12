@@ -47,13 +47,6 @@ sudo chmod a+x peinjector-control_install.sh
 sudo ./peinjector-control_install.sh
 ```
 
-generate your own certificat for the webgui
-```
-sudo openssl req -new -x509 -keyout /etc/peinjector-control/cert_example_do_not_use_this.pem -out /etc/peinjector-control/cert_example_do_not_use_this.pem -days 365 -nodes
-sudo service peinjector-control stop
-sudo service peinjector-control start
-```
-
 Install peinjector-interceptor (the MitM-Proxy with peinjector connector)
  - The install script installs mitmproxy (if not exists)!
  - Copies the interceptor to /etc/peinjector-interceptor
@@ -66,6 +59,21 @@ cd /tmp/peinjector/pe-injector-interceptor/install/
 sudo chmod a+x peinjector-interceptor_install.sh
 sudo ./peinjector-interceptor_install.sh
 ```
+
+## hardening
+replace the webgui certificat with your own
+```
+sudo openssl req -new -x509 -keyout /etc/peinjector-control/cert_example_do_not_use_this.pem -out /etc/peinjector-control/cert_example_do_not_use_this.pem -days 365 -nodes
+sudo service peinjector-control stop
+sudo service peinjector-control start
+```
+
+set a password for the gui
+1. Go _to https://{your_ip}:3333/settings.htm_
+1. set a password (_set password for user 'admin'_)
+1. activate the authentication (_enable authentication_)
+1. USER: admin; PASS: {your_pass}
+
 
 ## Usage
 1. Go to _https://{your_ip}:3333_
