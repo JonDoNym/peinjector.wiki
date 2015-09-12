@@ -2,13 +2,13 @@
 Install all components (server, webgui, proxy) at one system and use it for a small example.
 This tutorial also works with debian.
 
+## Ports
  - **3333:**    python webserver (GUI)
  - **31337:**   peinjector data port (communication proxy <-> peinjector)
  - **31338:**   peinjector control port (communication GUI <-> peinjector)
  - **8080:**    proxy
 
-### Installation
-
+## Installation
 Preparations for git clone
 ```
 sudo apt-get update
@@ -60,7 +60,7 @@ sudo chmod +x peinjector-interceptor_install.sh
 sudo ./peinjector-interceptor_install.sh
 ```
 
-### Usage
+## Usage
 1. Go to _https://{your_ip}:3333_
 1. Navigate to "_shellcode_"
 1. Scroll to "_demo (calc)_"
@@ -69,7 +69,7 @@ sudo ./peinjector-interceptor_install.sh
 1. Download any PE-File (example: putty.exe)
 1. You will see, the program is infected!
 
-### Peinjector features
+## Peinjector features
  - Remove integrated integrity checks, such as PE header checksums, certificates, force-check-checksum-flag, ...
  - Try to inject the shellcode at the end of an executable section. This is possible because of the gap between the SizeOfRawData and the VirtualSize value.
  - Try to resize an executable section and to inject the shellcode there. This is possible because of the gap between the FileAlignment and the SectionAlignment value.
