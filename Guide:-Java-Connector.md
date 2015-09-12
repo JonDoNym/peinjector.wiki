@@ -15,7 +15,8 @@ eu.peinjector
            |        over the control port (=WebGUI)
            |
            +-- LibPeDataProtocol.java
-           |        This class send a pe-header to the server and resive the LibPePatch
+           |        This class send a pe-header to the server over the 
+           |        data port and resive the LibPePatch (class)
            |
            +-- LibPePatch.java
            |        With this class you can infect the filestream of the file
