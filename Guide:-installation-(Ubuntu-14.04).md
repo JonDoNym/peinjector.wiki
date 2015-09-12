@@ -1,4 +1,5 @@
 Install all components (server, webgui, proxy) on one system and use it for a small example.
+This tutorial also works with debian.
 
 ### installation
 
