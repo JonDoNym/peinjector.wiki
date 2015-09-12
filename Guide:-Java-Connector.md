@@ -38,3 +38,9 @@ Make sure, that the control port and data port are reachable: **/etc/peinjector/
 data_interface=0
 control_interface=0
 ```
+
+restart the peinjector-server
+```
+sudo service peinjector stop
+sudo service peinjector start
+```
