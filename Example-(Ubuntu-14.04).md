@@ -31,7 +31,7 @@ install peinjector-control (manage the peinjector server with webgui)
  - install the python webserver as a service with autostart!  (sudo service peinjector-control start|stop)
  - CONFIG: /etc/peinjector-control
  - LOG: /var/log/peinjector-control
- - **go to:  https://{your_ip}:3333/**
+ - **webserver listen on:  https://{your_ip}:3333/**
 ```
 cd /tmp/peinjector/pe-injector-control/install/
 sudo chmod +x peinjector-control_install.sh
