@@ -47,6 +47,11 @@ sudo chmod a+x peinjector-control_install.sh
 sudo ./peinjector-control_install.sh
 ```
 
+generate your own certificat for the webgui
+```
+sudo openssl req -new -x509 -keyout /etc/peinjector-control/cert_example_do_not_use_this.pem -out /etc/peinjector-control/cert_example_do_not_use_this.pem -days 365 -nodes
+```
+
 Install peinjector-interceptor (the MitM-Proxy with peinjector connector)
  - The install script installs mitmproxy (if not exists)!
  - Copies the interceptor to /etc/peinjector-interceptor
