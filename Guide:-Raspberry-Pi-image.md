@@ -1,5 +1,18 @@
 ## Overview
 Preconfigured Raspberry Pi (2) dd - Image, based on [Minibian](https://minibianpi.wordpress.com/).
+In this image all the components (server, WebGUI, Proxy) are installed. The system needs a IP via DHCP!
+
+**SSH:**
+```
+user: root
+pass: raspberry
+```
+
+**Ports:**
+ - **3333:**    python webserver (GUI)
+ - **31337:**   peinjector data port (communication proxy <-> peinjector)
+ - **31338:**   peinjector control port (communication GUI <-> peinjector)
+ - **8080:**    proxy
 
 ## Download 
 ```
@@ -23,3 +36,14 @@ Use [7-Zip](http://www.7-zip.org/)
 * [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 * [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 * [Mac Os](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+
+## Usage
+ - The system needs a IP via DHCP
+ - peinjector, peinjector-control und peinjector-interceptor laufen als Service.
+
+SSH Zugang: root
+Passwort: raspberry
+
+Der Interceptor-Proxy hört auf Port 8080 und das Config-Interface ist via https auf Port 3333 zu erreichen.
+
+Viel Spaß damit ;)
