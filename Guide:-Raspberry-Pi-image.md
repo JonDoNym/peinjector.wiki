@@ -45,13 +45,3 @@ Use [7-Zip](http://www.7-zip.org/)
 1. Set your firefox proxy setting to _{your_rasp_ip}:8080_
 1. Download any PE-File (Example: putty.exe or a hundreds of megabytes big AV setup to see the seamless infection in action)
 1. You will see, the program is infected!
-
-## Peinjector features
- - Remove integrated integrity checks, such as PE header checksums, certificates, force-check-checksum-flag, ...
- - Try to inject the shellcode at the end of an executable section. This is possible because of the gap between the SizeOfRawData and the VirtualSize value.
- - Try to resize an executable section and to inject the shellcode there. This is possible because of the gap between the FileAlignment and the SectionAlignment value.
- - Insert a new section and inject the shellcode there.
- - Try to discover if the executable could possibly detect infection (e.g. NSIS setups) and skip the executable.
- - Generate a random name for sections created by the "new section name" flag.
- - Encrypt payload with random keys. The decryption stub is generated and obfuscated individually on-the-fly for each injection, using the integrated polymorphic engine.
- - Inject shellcode with one of the enabled methods and insert an obfuscated jump to the payload in another section. The EP doesn't point to the shellcode now, but this can increase some AV's heuristic detection rate. _(default: OFF)_
