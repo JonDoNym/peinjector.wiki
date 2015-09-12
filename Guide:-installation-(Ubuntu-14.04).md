@@ -7,8 +7,6 @@ This tutorial also works with debian.
  - **31338:**   peinjector control port (communication GUI <-> peinjector)
  - **8080:**    proxy
 
-Attention: 31337 and 31338 listen on localhost only. You can change this in the GUI.
-
 ### installation
 
 preparations for git clone
