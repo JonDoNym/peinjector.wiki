@@ -2,7 +2,7 @@
 Install all components (server, webgui, proxy) at one system and use it for a small example.
 This tutorial also works with debian.
 
-**Ports**    
+**Ports**
  - **3333:**    python webserver (GUI)
  - **31337:**   peinjector data port (communication proxy <-> peinjector)
  - **31338:**   peinjector control port (communication GUI <-> peinjector)
