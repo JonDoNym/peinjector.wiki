@@ -9,19 +9,19 @@ This tutorial also works with ubuntu and debian.
  - **8080:**    proxy
 
 ## Installation
-Preparations for git clone
+**Preparations for git clone**
 ```
 sudo apt-get update
 sudo apt-get install git
 ```
 
-Clone peinjector project
+**Clone peinjector project**
 ```
 cd /tmp
 git clone https://github.com/JonDoNym/peinjector
 ```
 
-Install peinjector-server (Provides PE file patching as a service)
+**Install peinjector-server** (Provides PE file patching as a service)
  - The install script installs gcc (if not exist)
  - Compiles the source and copies the binary to /usr/bin/peinjector
  - Installs the server as a service with autostart!  (sudo service peinjector start|stop)
@@ -34,7 +34,7 @@ sudo chmod a+x peinjector_install.sh
 sudo ./peinjector_install.sh
 ```
 
-Install peinjector-control (manages the peinjector server via webgui)
+**Install peinjector-control** (manages the peinjector server via webgui)
  - The install script installs python3 (if not exists)
  - Copies the controller to /etc/peinjector-control 
  - Installs the python webserver as a service with autostart!  (sudo service peinjector-control start|stop)
@@ -47,7 +47,7 @@ sudo chmod a+x peinjector-control_install.sh
 sudo ./peinjector-control_install.sh
 ```
 
-Install peinjector-interceptor (the MitM-Proxy with peinjector connector)
+**Install peinjector-interceptor** (the MitM-Proxy with peinjector connector)
  - The install script installs mitmproxy (if not exists)!
  - Copies the interceptor to /etc/peinjector-interceptor
  - Installs the interceptor as a service with autostart!  (sudo service peinjector-interceptor start|stop)
@@ -61,20 +61,20 @@ sudo ./peinjector-interceptor_install.sh
 ```
 
 ## hardening
-replace the webgui certificat with your own
+**replace the webgui certificat with your own**
 ```
 sudo openssl req -new -x509 -keyout /etc/peinjector-control/cert_example_do_not_use_this.pem -out /etc/peinjector-control/cert_example_do_not_use_this.pem -days 365 -nodes
 sudo service peinjector-control stop
 sudo service peinjector-control start
 ```
 
-set a password for the gui
+**set a password for the gui**
  1. Go _to https://{your_ip}:3333/settings.htm_
  1. set a password (_set password for user 'admin'_)
  1. activate the authentication (_enable authentication_)
  1. USER: admin; PASS: {your_pass}
 
-binding the peinjector ports on localhost   
+**binding the peinjector ports on localhost**   
 if you do that, only the webgui and the proxy can connect to the injector server (recommend)
  1. Go to _https://{your_ip}:3333/injector.htm_
  1. click on the _local_ button (control interface)
