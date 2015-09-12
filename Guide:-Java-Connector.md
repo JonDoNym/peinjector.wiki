@@ -47,4 +47,7 @@ sudo service peinjector start
 ```
 
 ## Java Connector
-Download the [Java Connector](https://github.com/JonDoNym/peinjector/tree/master/peinjector/connectors/java) and copy the **eu/peinjector** folder to your Java project. Configure the Example (_peinjectorserver_, _controlPort_, _dataPort_, _sourceFile_, _infectFile_) and runn the main method.
+Download the [Java Connector](https://github.com/JonDoNym/peinjector/tree/master/peinjector/connectors/java) and copy the **eu/peinjector** folder to your Java project. Configure Example.java (_peinjectorserver_, _controlPort_, _dataPort_, _sourceFile_, _infectFile_) and run the main method.
+
+The Java Connector can manage the peinjector  (= WebGUI)    
+and send and infect files in the stream. (= Proxy)
