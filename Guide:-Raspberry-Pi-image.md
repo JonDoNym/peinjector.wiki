@@ -15,7 +15,7 @@ All the components (Server, WebGUI, Proxy) are installed. The system needs a IP 
 ## Download 
 ```
 raspi2_peinjector_image.xz
-SHA-256: -
+SHA-256: 03E8BEF53FCA2E80B1CB0A242B3B48DA25B11CC46F8AE05B47B3E3B5A3BF8403
 ```
  - [Download from Google Drive](https://drive.google.com/file/d/0B6Ky4EnlmZeMOG9zMGVoUk1EbGc)
  - [Download from Dropbox](https://www.dropbox.com/s/hv3il65ybjksyrd/raspi2_peinjector_image.xz?dl=0)
