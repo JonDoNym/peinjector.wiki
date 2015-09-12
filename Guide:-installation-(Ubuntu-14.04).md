@@ -56,7 +56,7 @@ Install peinjector-interceptor (the MitM-Proxy with peinjector connector)
  - **Proxy listens on: 8080**
 ```
 cd /tmp/peinjector/pe-injector-interceptor/install/
-sudo chmod +x peinjector-interceptor_install.sh
+sudo chmod a+x peinjector-interceptor_install.sh
 sudo ./peinjector-interceptor_install.sh
 ```
 
@@ -66,7 +66,7 @@ sudo ./peinjector-interceptor_install.sh
 1. Scroll to "_demo (calc)_"
 1. Click on "_create and send shellcode_"
 1. Set your firefox proxy setting to _{your_ip}:8080_
-1. Download any PE-File (example: putty.exe)
+1. Download any PE-File (Example: putty.exe or a hundreds of megabytes big AV setup to see the seamless infection in action)
 1. You will see, the program is infected!
 
 ## Peinjector features
