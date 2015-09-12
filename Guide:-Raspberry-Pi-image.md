@@ -3,8 +3,8 @@ Preconfigured Raspberry Pi (2) dd - Image, based on [Minibian](https://minibianp
 In this image all the components (server, WebGUI, Proxy) are installed. The system needs a IP via DHCP!
 
 **SSH:**
- - user: root
- - pass: raspberry
+ - user: **root**
+ - pass: **raspberry**
 
 **Ports:**
  - **3333:**    python webserver (GUI)
