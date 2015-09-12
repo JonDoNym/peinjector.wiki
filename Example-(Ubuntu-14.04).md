@@ -60,7 +60,7 @@ sudo ./peinjector-interceptor_install.sh
  - download any PE-File (example: putty.exe)
  - you will see, the program is infected
 
-### Info
+### peinjector feature
  - Remove integrated integrity checks, such as PE header checksums, certificates, force-check-checksum-flag, ...
  - Try to inject the shellcode at the end of an executable section. This is possible because of the gap between the SizeOfRawData and the VirtualSize value.
  - Try to resize an executable section and to inject the shellcode there. This is possible because of the gap between the FileAlignment and the SectionAlignment value.
@@ -69,5 +69,4 @@ sudo ./peinjector-interceptor_install.sh
  - Generate a random name for sections created by the "new section name" flag.
  - Encrypt payload with random keys. The decryption stub is generated and obfuscated individually on-the-fly for each injection, using the integrated polymorphic engine.
  - Inject shellcode with one of the enabled methods and insert an obfuscated jump to the payload in another section. The EP doesn't point to the shellcode now, but this can increase some AV's heuristic detection rate. _(default: OFF)_
-
 
