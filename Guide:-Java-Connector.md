@@ -45,3 +45,6 @@ restart the peinjector-server
 sudo service peinjector stop
 sudo service peinjector start
 ```
+
+## Java Connector
+Download the Java Connector [[https://github.com/JonDoNym/peinjector/tree/master/peinjector/connectors/java]] and copy the **eu/peinjector** folder to your Java project.
