@@ -61,7 +61,7 @@ sudo ./peinjector-interceptor_install.sh
 ```
 
 ## hardening
-**replace the webgui certificat with your own**
+**replace the webgui certificate with your own**
 ```
 sudo openssl req -new -x509 -keyout /etc/peinjector-control/cert_example_do_not_use_this.pem -out /etc/peinjector-control/cert_example_do_not_use_this.pem -days 365 -nodes
 sudo service peinjector-control stop
