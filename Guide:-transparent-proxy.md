@@ -11,7 +11,7 @@
 install peinjector on vm "router": https://github.com/JonDoNym/peinjector/wiki/Guide:-full-installation
 
 #### STEP 2 (vm router):
-test the basic installation  (config the proxy your browser; set e shellcode; infect a pe-file)
+test the basic installation  (config the proxy your browser; set shellcode; infect a pe-file)
 
 #### STEP 3 (vm router): reconfiguration
 config the transparent mode: **/etc/peinjector-interceptor/config.ini**
@@ -27,7 +27,7 @@ service peinjector-interceptor start
 
 #### STEP 5 (vm router): activate forwarding
 ```
-sysctl -w net.ipv4.ip_forward=1     # this is NOT persistence !1!!11!!!
+sysctl -w net.ipv4.ip_forward=1     # this is NOT persistent !
 ```
 
 #### STEP 6 (vm router): redirect http and https traffic to the proxy
