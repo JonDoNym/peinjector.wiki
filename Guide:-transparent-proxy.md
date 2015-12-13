@@ -14,7 +14,7 @@ install peinjector on vm "router": https://github.com/JonDoNym/peinjector/wiki/G
 test the basic installation  (config the proxy your browser; set e shellcode; infect a pe-file)
 
 #### STEP 3: reconfiguration
-config the transparent mode: /etc/peinjector-interceptor/config.ini
+config the transparent mode: **/etc/peinjector-interceptor/config.ini**
 ```
 mode = transparent
 ```
