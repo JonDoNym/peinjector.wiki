@@ -20,7 +20,6 @@ SHA-256: 03E8BEF53FCA2E80B1CB0A242B3B48DA25B11CC46F8AE05B47B3E3B5A3BF8403
  - [Download from Google Drive](https://drive.google.com/file/d/0B6Ky4EnlmZeMOG9zMGVoUk1EbGc)
  - [Download from Dropbox](https://www.dropbox.com/s/8xgwpl4qlztandq/rpi2_peinjector.img.xz?dl=0)
  - [Download from OneDrive](http://1drv.ms/1Q9rY4q)
- - [Download from 0x1337.eu](https://0x1337.eu/downloads/rpi2_peinjector.img.xz)
 
 ## Unpack
 xz is a lossless data file format: [[https://en.wikipedia.org/wiki/Xz]]
